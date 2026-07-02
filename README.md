@@ -1,6 +1,6 @@
-# Text Based Language Translator with GUI
+# 🌐 Text-Based Language Translator
 
-A simple **Text Based Language Translator with GUI** built in Python using `tkinter` for the interface and `deep_translator` for performing translations. This application enables users to **easily translate text between multiple languages** through an interactive and user-friendly GUI.
+A simple **Text Based Language Translator with GUI** built in Python using `tkinter` for the interface and `deep_translator` for performing translations.This application allows users to translate text between multiple languages through a simple and user-friendly graphical interface.
 
 ## Features
 
@@ -8,7 +8,7 @@ A simple **Text Based Language Translator with GUI** built in Python using `tkin
 - **Swap languages** functionality to switch source and target languages.
 - **Clear text** option to reset input and output fields.
 - Placeholder text in the input box for guidance.
-- User friendly **GUI** built with `tkinter`.
+- User-friendly **GUI** built with `tkinter`.
 
 ---
 
@@ -16,16 +16,15 @@ A simple **Text Based Language Translator with GUI** built in Python using `tkin
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/Your-username/Translator-App.git
+git clone https://github.com/Shruti788/Translator-App.git
 ```
-2. **Navigate to the project directory::**
+2. **Navigate to the project directory:**
 ```bash
 cd Translator-App
 ```
-3. **Install dependencies::**
+3. **Install dependencies:**
 ```bash
 pip install deep-translator
-pip install tk
 ```
 
 ---
@@ -34,7 +33,7 @@ pip install tk
 
 1. **Run the main Python file:**
 ```bash
-python translator.py
+python Translator.py
 ```
 
 2. **The GUI window will open like this:**
@@ -66,7 +65,34 @@ python translator.py
 
 ## Supported Languages
 
-Arabic, Bengali, Chinese (Simplified & Traditional), Dutch, English, French, German, Gujarati, Hindi, Italian, Japanese, Kannada, Korean, Marathi, Nepali, Punjabi, Spanish, Tamil, Telugu, Urdu.
+- Arabic
+- Bengali
+- Chinese (Simplified & Traditional)
+- Dutch
+- English
+- French
+- German
+- Gujarati
+- Hindi
+- Italian
+- Japanese
+- Kannada
+- Korean
+- Marathi
+- Nepali
+- Punjabi
+- Spanish
+- Tamil
+- Telugu
+- Urdu
+
+## Future Improvements
+
+- Voice-to-text translation
+- Text-to-speech output
+- Translation history
+- Auto language detection
+  
 
 
 
